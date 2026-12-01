@@ -4,7 +4,6 @@
 >
 > For the "why" → see [VISION.md](../VISION.md)
 > For strategic decisions → see [STRATEGY.md](./STRATEGY.md)
-> For customer acquisition → see [CUSTOMER-ACQUISITION-PLAYBOOK.md](./CUSTOMER-ACQUISITION-PLAYBOOK.md)
 
 *Last updated: 2026-02-27*
 
@@ -48,7 +47,7 @@
 |---|------|----------|--------|-------|
 | 1 | Landing page at `/` for unauthenticated users | P0 | 1 day | Hero, features grid, pricing, CTA |
 | 2 | Gumroad/Lemonsqueezy product setup | P0 | 1 hour | $149 early access, GitHub repo access |
-| 3 | Launch posts (LinkedIn, Twitter, Reddit, IH) | P0 | 2 hours | Use templates from CUSTOMER-ACQUISITION-PLAYBOOK.md |
+| 3 | Launch posts (LinkedIn, Twitter, Reddit, IH) | P0 | 2 hours | — |
 | 4 | Cold outreach (5-10 messages) | P1 | 1 hour/day | Target: non-technical founders, agencies |
 | 5 | Demo video (5 min) | P1 | 2 hours | Entity → running app flow |
 

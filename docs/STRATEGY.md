@@ -243,15 +243,6 @@ Licensing has been simplified to match the final decision:
 - Dev.to technical deep-dive
 - Product Hunt
 
-### Detailed Playbook
-
-See [docs/CUSTOMER-ACQUISITION-PLAYBOOK.md](./CUSTOMER-ACQUISITION-PLAYBOOK.md) for:
-- Copy-paste outreach templates
-- Pricing tiers
-- Day-by-day schedule
-- Objection handling
-- Tracking metrics
-
 ---
 
 ## 8. Key Architectural Decisions Log
@@ -344,7 +335,6 @@ See [docs/CUSTOMER-ACQUISITION-PLAYBOOK.md](./CUSTOMER-ACQUISITION-PLAYBOOK.md) 
 | `packages/domain/src/` | Business entities (CRM, HR, projects, etc.) |
 | `packages/ui/src/` | Shared React components |
 | `tools/license-keygen/` | PRIVATE — license key generator (gitignored) |
-| `docs/CUSTOMER-ACQUISITION-PLAYBOOK.md` | Outreach templates, pricing, launch plan |
 
 ---
 
