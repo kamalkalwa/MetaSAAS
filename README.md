@@ -17,6 +17,32 @@ flowchart LR
 
 > **You describe _what_ your app needs. MetaSAAS handles _how_ it works.**
 
+## Screenshots
+
+![MetaSAAS walkthrough](screenshots/metasaas-product-launch.gif)
+
+| Dashboard | Activity log |
+|---|---|
+| ![Dashboard](screenshots/02-dashboard-light.png) | ![Activity log](screenshots/03-activity-light.png) |
+| **Billing** | **Command palette (⌘K)** |
+| ![Billing](screenshots/04-billing-light.png) | ![Command palette](screenshots/06-command-palette.png) |
+
+<details>
+<summary>Landing page, settings and dark mode</summary>
+
+| Light | Dark |
+|---|---|
+| ![Landing page](screenshots/01-landing-light.png) | ![Landing page, dark](screenshots/12-landing-dark.png) |
+| ![Settings](screenshots/05-settings-light.png) | ![Settings, dark](screenshots/07-settings-dark.png) |
+| ![Dashboard](screenshots/02-dashboard-light.png) | ![Dashboard, dark](screenshots/08-dashboard-dark.png) |
+| ![Billing](screenshots/04-billing-light.png) | ![Billing, dark](screenshots/09-billing-dark.png) |
+| ![Activity log](screenshots/03-activity-light.png) | ![Activity log, dark](screenshots/10-activity-dark.png) |
+| ![Command palette](screenshots/06-command-palette.png) | ![Command palette, dark](screenshots/11-command-palette-dark.png) |
+
+</details>
+
+The screenshots run on the seeded demo data (`pnpm db:seed`). `screenshots/capture.mjs` regenerates them with Playwright.
+
 ## Two Ways to Build
 
 You can write entity definitions in TypeScript, or describe what you want in the AI chat sidebar. Both produce the exact same result.
